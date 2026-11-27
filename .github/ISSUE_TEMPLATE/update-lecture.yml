@@ -131,14 +131,12 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## Lab Tutorial 
-        Here you can upload the actual tutorial itself. You have two options for where the tutorial lives:
+        ## Lecture Presentation File
+        Here you can upload the actual lecture presentation itself. You have two options for where the tutorial lives:
         ### in `moledata` 
-        Here you can select to upload the tutorial itself (ideally as a markdown file).
-        If a markdown, we will convert it into an html on the website with a nice uniform layout for traversing all the tutorial contents.
-        The file will be saved as README.md in the lab directory.
+        Here you can select to upload the Lecture itself (ideally as a pdf).
         
-        If you select this option, in following textbox you should either input the tutorial text directly or upload a markdown file with the contents of the lab.
+        If you select this option, in following textbox you upload a pdf of the lecture.
         
         ### hosted offsite 
         If you prefer that the presentation itself is hosted off-site (e.g., a personal repo, on Figshare, etc.), you may select this option.
