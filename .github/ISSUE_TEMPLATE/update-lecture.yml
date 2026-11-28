@@ -133,12 +133,12 @@ body:
       value: |
         ## Lecture Presentation File
         Here you can upload the actual lecture presentation itself. You have two options for where the tutorial lives:
-        ### in `moledata` 
+        ### 1) in `moledata` 
         Here you can select to upload the Lecture itself (ideally as a pdf).
         
         If you select this option, in following textbox you upload a pdf of the lecture.
         
-        ### hosted offsite 
+        ### 2) hosted offsite 
         If you prefer that the presentation itself is hosted off-site (e.g., a personal repo, on Figshare, etc.), you may select this option.
         For ease of archiving, reproducibility, computing interactions, and standardization, we do not recommend this option.
         
