@@ -5,17 +5,26 @@ Molecular Evolution (MOLE). This page is for faculty adding or updating their ma
 
 ---
 
+The current state of lab/lecture materials can be found here [materials-registry.csv](https://github.com/molevolworkshop/moledata/blob/main/_data/materials-registry.csv).
+You can find more information about this registry in the section below titled **Materials registry**
+
 ## How to update my lecture and/or labs?
 
+There are three ways that faculty can update their materials:
+
+### 1 Using a GitHub Issue Template
 We encourage faculty to use the GitHub issue templates 
 - [lecture](https://github.com/molevolworkshop/moledata/issues/new?template=update-lecture.yml)
 - [lab](https://github.com/molevolworkshop/moledata/issues/new?template=update-lab.yml)
 
 Filling out these templates is recommended because it will automatically format the data, update metadata files as needed, and submit a Pull Request on your behalf. 
 
+
+### 2) Make Changes to the Repo Locally and Submit a PR
 If submitting a Pull Request directly, you will need to fork the [moledata repo](https://github.com/molevolworkshop/moledata) and ensure that your materials are appropriately formatted (see below).
 
-**Don't want to deal with GitHub?** Email your slides or lab files to the workshop director and they'll add them for you.
+### 3) Email Updated Materials to a Director
+Email your slides or lab files to the workshop director and they'll add them for you.
 
 ## Other information (not needed for updates via GitHub issue template)
 
