@@ -20,7 +20,7 @@ item_id,category,title,presenter,material_location
 "species-tree-estimation","lecture","Species tree estimation","laura-kubatko",""
 "paup-session","lab","PAUP*","david-swofford","{{ site.baseurl }}/materials/labs/paup/paup-lab.html"
 "svdquartets-tutorial","lab","Species tree estimation with SVDQuartets","laura-kubatko","{{ site.baseurl }}/materials/labs/svdquartets_tutorial/species-trees-tutorial-2026.html"
-"reticulate-evolution-networks","lecture","Reticulate evolution and phylogenetic networks","claudia-solis-lemus","https://figshare.com/articles/presentation/MOLE_2025_Phylogenetic_networks_lecture/29144483?file=54806237"
+"reticulate-evolution-networks","lecture","Reticulate evolution and phylogenetic networks","claudia-solis-lemus","https://figshare.com/articles/presentation/MOLE_2027_Phylogenetic_networks/35144917?file=71973382"
 "network-models-tutorial","lab","Phylogenetic network models","claudia-solis-lemus","https://solislemuslab.github.io/snaq-tutorial/"
 "migrate-bayesfactor","lecture","Migrate and Bayes factors","peter-beerli",""
 "migrate-tutorial","lab","Migrate","peter-beerli","{{ site.baseurl }}/materials/labs/migrate_tutorial/MIGRATEtutorial2023.html"
