@@ -8,7 +8,7 @@ item_id,category,title,presenter,material_location
 "phylogenetic-models","lecture","Phylogenetic models","rosana-zenil-ferguson","https://roszenil.github.io/mytutorials/docs/statistics/files/phylogenetic_models.pdf"
 "bayesian-inference-intro","lecture","Introduction to Bayesian inference","rosana-zenil-ferguson","https://roszenil.github.io/mytutorials/docs/statistics/files/bayesian_stats_intro.pdf"
 "model-selection","lecture","Model selection","jeremy-brown",""
-"bayesian-phylogenetics","lecture","Bayesian phylogenetics","claudia-solis-lemus",""
+"bayesian-phylogenetics","lecture","Bayesian phylogenetics","claudia-solis-lemus","https://doi.org/10.6084/m9.figshare.35144920"
 "iqtree-intro","lecture","Introduction to IQ-TREE","TAs",""
 "iqtree-lab","lab","IQ-TREE","TAs","https://iqtree.github.io/workshop/molevol_tutorial2026"
 "revbayes-graphical-models","lecture","RevBayes graphical models","jeremy-brown",""
